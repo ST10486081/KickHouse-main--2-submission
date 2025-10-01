@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - SNEAKER HOUSE | Review Your Order</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="header-top">
+                <a href="index.html">
+                    <img src="_images/logo.jpg" alt="SNEAKER HOUSE Logo">
+                </a>
+                <div class="widgets">
+                    <a href="about.html" class="widget-link">About Us</a>
+                    <a href="login.html" class="widget-link">Login</a>
+                    <a href="wishlist.html" class="widget-link">Wishlist</a>
+                    <a href="cart.html" class="widget-link">Cart</a>
+                    <a href="contact.html" class="widget-link">Contact</a>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop All</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-bottom">
+                <nav class="header-nav">
+                    <a href="femaleSneaker.html">Female Sneakers</a>
+                    <a href="maleSneaker.html">Male Sneakers</a>
+                    <a href="kidsSneaker.html">Kids Sneakers</a>
+                </nav>
+                
+                <div class="search-container">
+                    <input type="text" placeholder="Search for products, brands...">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page">
+        <h1>Your Shopping Cart</h1>
+        
+        <section class="cart-content">
+            <div class="cart-items">
+                <h2>Items in your Cart</h2>
+                
+                <div class="cart-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Subtotal</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="cart-item-row">
+                                <td class="product-info-cell">
+                                    <img src="_images/sneaker5.jpg" alt="Converse Run Star Motion" class="cart-img">
+                                    <div class="product-details">
+                                        <h4>Converse Run Star Motion</h4>
+                                        <p>Size: UK 6 / Color: Black</p>
+                                    </div>
+                                </td>
+                                <td>R 2 750</td>
+                                <td>
+                                    <input type="number" value="1" min="1" class="quantity-input">
+                                </td>
+                                <td>R 2 750</td>
+                                <td>
+                                    <button class="remove-btn">X</button>
+                                </td>
+                            </tr>
+
+                            <tr class="cart-item-row">
+                                <td class="product-info-cell">
+                                    <img src="_images/sneaker17.jpg" alt="Adidas Ultraboost Light" class="cart-img">
+                                    <div class="product-details">
+                                        <h4>Adidas Ultraboost Light</h4>
+                                        <p>Size: UK 9 / Color: White/Orange</p>
+                                    </div>
+                                </td>
+                                <td>R 3 500</td>
+                                <td>
+                                    <input type="number" value="1" min="1" class="quantity-input">
+                                </td>
+                                <td>R 3 500</td>
+                                <td>
+                                    <button class="remove-btn">X</button>
+                                </td>
+                            </tr>
+                            
+                            <tr class="cart-item-row">
+                                <td class="product-info-cell">
+                                    <img src="_images/sneaker14.jpg" alt="New Balance 990v6 Kids" class="cart-img">
+                                    <div class="product-details">
+                                        <h4>New Balance 990v6 (Kids)</h4>
+                                        <p>Size: UK 12 / Color: Grey</p>
+                                    </div>
+                                </td>
+                                <td>R 1 800</td>
+                                <td>
+                                    <input type="number" value="2" min="1" class="quantity-input">
+                                </td>
+                                <td>R 3 600</td>
+                                <td>
+                                    <button class="remove-btn">X</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="continue-shopping">
+                    <a href="index.html" class="continue-link">← Continue Shopping</a>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-details">
+                    <div class="summary-line">
+                        <span>Subtotal (3 items)</span>
+                        <span>R 9 850</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Shipping Estimate</span>
+                        <span>R 150</span>
+                    </div>
+                    <div class="summary-line total-line">
+                        <span>Estimated Total</span>
+                        <span class="total-amount">R 10 000</span>
+                    </div>
+                </div>
